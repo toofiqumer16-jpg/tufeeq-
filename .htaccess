@@ -1,0 +1,4 @@
+# If the whole project folder is placed in htdocs, send visitors to public/
+RewriteEngine On
+RewriteRule ^$ public/ [L]
+RewriteRule ^((?!public/).*)$ public/$1 [L]
